@@ -32,7 +32,7 @@ export const SNAPSHOT_ITEMS = [
   {
     label: 'Core Languages',
     value: 'C · C++ · Python · Java',
-    detail: 'JavaScript & TypeScript',
+    detail: 'JavaScript ',
   },
   {
     label: 'Location',
@@ -63,7 +63,7 @@ export const SKILL_CATEGORIES = [
     title: 'Web Technologies',
     icon: 'language',
     colSpan: 'lg:col-span-2',
-    items: ['HTML', 'CSS', 'React.js', 'TypeScript'],
+    items: ['HTML', 'CSS', 'React.js', 'JavaScript'],
   },
   {
     title: 'Databases',
