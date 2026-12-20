@@ -20,7 +20,7 @@ export const SNAPSHOT_ITEMS = [
   {
     label: 'Academic Standing',
     value: 'B.E. CSE (2024–2028)',
-    detail: 'CGPA: 7.55/10 (up to 4th semester)',
+    detail: 'CGPA: 7.05/10 (up to 4th semester)',
     tabularNums: true,
   },
   {
