@@ -77,7 +77,7 @@ export default function Hero() {
                   Lokesh N Kuler
                 </span>
                 <span className="font-label text-label-sm text-dark-on-surface-variant">
-                  B.E. CSE &apos;28 · RGIT, Bengaluru
+                  B.E. CSE, RGIT, Bengaluru
                 </span>
               </div>
               <span className="px-2.5 py-0.5 lg:px-3 lg:py-1 rounded-full bg-dark-primary-container text-dark-on-primary-container font-label text-label-sm whitespace-nowrap">
@@ -99,9 +99,8 @@ export default function Hero() {
               {item.label}
             </span>
             <span
-              className={`font-headline text-headline-md text-dark-on-surface ${
-                item.tabularNums ? 'tabular-nums' : ''
-              }`}
+              className={`font-headline text-headline-md text-dark-on-surface ${item.tabularNums ? 'tabular-nums' : ''
+                }`}
             >
               {item.value}
             </span>
