@@ -27,12 +27,12 @@ export default function Hero() {
             </p>
           </div>
 
-          <div className="w-full md:w-auto grid grid-cols-2 md:flex md:flex-wrap items-center gap-gutter-sm lg:gap-gutter-md pt-1">
+          <div className="w-full md:w-auto grid grid-cols-2 md:flex md:flex-wrap items-center gap-gutter-sm lg:gap-gutter-md pt-1" id="explore">
             <a
               href="#projects"
               className="inline-flex items-center justify-center gap-2 px-4 py-3 md:px-5 md:py-2.5 lg:px-6 lg:py-3 rounded-full bg-burgundy text-on-burgundy font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-burgundy-hover whitespace-nowrap"
             >
-              <span>Explore My Work</span>
+              <span class="explore">Explore My Work</span>
               <span
                 className="material-symbols-outlined text-[18px] hidden lg:inline-block"
                 aria-hidden="true"
