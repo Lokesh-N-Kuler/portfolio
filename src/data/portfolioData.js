@@ -159,7 +159,7 @@ export const PROJECTS = [
     title: 'CityPilot AI',
     badge: '02 · SMART CITY & AI',
     colSpan: 'lg:col-span-3',
-    visualType: 'citypilot',
+    image: '/images/project_citypilot.jpg',
     imageAlt: 'CityPilot AI Bengaluru smart city digital twin interface preview',
     summary:
       'AI-powered smart city digital twin for Bengaluru unifying live traffic, flood risk, air quality, weather, and emergency telemetry in an interactive React dashboard backed by FastAPI and Gemini 2.5 Flash.',
@@ -221,7 +221,7 @@ export const PROJECTS = [
     title: 'ReviewMind',
     badge: '03 · AI CODE REVIEW',
     colSpan: 'lg:col-span-3',
-    visualType: 'reviewmind',
+    image: '/images/project_reviewmind.png',
     imageAlt: 'ReviewMind AI code review agent and persistent memory workflow preview',
     summary:
       'AI-powered code review agent with persistent project memory, pairing deterministic Python AST security checks, Hindsight semantic memory banks, and Groq LLM structured reviews inside a Monaco Editor UI.',
@@ -289,7 +289,7 @@ export const PROJECTS = [
     title: 'AI-Powered Terminal',
     badge: '04 · DEVELOPER TOOLING',
     colSpan: 'lg:col-span-3',
-    visualType: 'terminal',
+    image: '/images/project_ai_terminal.jpg',
     imageAlt: 'AI-Powered Terminal xterm.js multi-shell interface preview',
     summary:
       'Browser-based multi-shell terminal emulator built with React, xterm.js, and FastAPI, supporting stateful PowerShell, CMD, and Bash command execution with persistent SQLite command history.',
